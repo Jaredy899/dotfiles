@@ -43,6 +43,7 @@ backup_and_link() {
   mkdir -p "$CONFIG_DIR/fastfetch" "$CONFIG_DIR/mise" "$CONFIG_DIR/fish"
 
   ln -sf "$DOTFILES_DIR/bash/.bashrc" "$HOME/.bashrc"
+  ln -sf "$DOTFILES_DIR/bash/.bash_profile" "$HOME/.bash_profile"
 
   # Alpine BusyBox/ash fallback
   if grep -qi alpine /etc/os-release 2>/dev/null; then
