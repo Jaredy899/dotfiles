@@ -33,3 +33,4 @@ if [[ -n "${DOTFILES_EDITOR:-}" ]] && command -v "$DOTFILES_EDITOR" &>/dev/null;
   export SUDO_EDITOR="$DOTFILES_EDITOR"
 fi
 
+. "$HOME/.cargo/env"
